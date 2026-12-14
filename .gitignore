@@ -1,0 +1,8 @@
+# Drawings and converter output stay out of the repo
+*.dwg
+*.dxf
+*.pdf
+*.png
+*.bak
+_converted/
+__pycache__/
